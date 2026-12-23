@@ -1,7 +1,7 @@
 # Securing S3 Presigned URLs for Serverless Applications
 Sample serverless application that demonstrates multiple techniques used to secure S3 presigned URLs, including adding a Content-MD5 checksum, expiring URLs dynamically, and generating UUIDs to replace object names.
 
-Please read the [full blog post](https://aws-future-compute-blog-post-url.com).
+Please read the [full blog post](https://aws.amazon.com/blogs/compute/securing-amazon-s3-presigned-urls-for-serverless-applications/).
 
 ## Architecture
 
