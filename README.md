@@ -173,6 +173,25 @@ Your file will appear within your private S3 bucket.
 
 If you encounter an issue, open your browser's console and enable Debug-level messages to aid in your troubleshooting.
 
+## Common tasks
+
+### Temporary file access
+
+This sample covers one presigned URL flow, a browser uploading a file directly to a private bucket.
+The rules that apply to every presigned URL, including which credentials can sign one, how soon it
+expires, and how to restrict what it can do, are maintained in the *Amazon S3 User Guide*.
+
+- [Download and upload objects with presigned URLs](https://docs.aws.amazon.com/AmazonS3/latest/userguide/using-presigned-url.html)
+  is the main guide. It covers who can create a presigned URL, why a URL can expire earlier than its
+  stated expiration time, and how to limit one with the `s3:signatureAge` condition key.
+- [Uploading objects with presigned URLs](https://docs.aws.amazon.com/AmazonS3/latest/userguide/PresignedUrlUploadObject.html)
+  covers the upload case that the function in `/server` implements.
+- [Sharing objects with presigned URLs](https://docs.aws.amazon.com/AmazonS3/latest/userguide/ShareObjectPreSignedURL.html)
+  covers granting temporary read access instead of upload access.
+- [Identity and Access Management for Amazon S3](https://docs.aws.amazon.com/AmazonS3/latest/userguide/s3-access-control.html)
+  covers the permissions a presigned URL inherits from the principal that signs it, which is the
+  Lambda execution role configured above.
+
 ## Contributing
 
 We welcome community contributions! Please see [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines.
